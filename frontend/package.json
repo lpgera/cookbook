@@ -6,7 +6,7 @@
     "@apollo/client": "^4.3.9",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@fontsource/roboto": "^5.3.0",
+    "@fontsource/roboto": "^5.3.1",
     "@graphql-codegen/cli": "^8.0.0",
     "@graphql-codegen/near-operation-file-preset": "^6.0.2",
     "@graphql-codegen/typescript": "^7.0.1",
