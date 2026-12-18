@@ -32,4 +32,6 @@ COPY --from=dependencies /usr/src/app ./
 
 COPY --from=frontend /usr/src/app/frontend/build frontend/build
 
+USER node
+
 CMD ["npm", "run", "start", "-w", "backend"]
