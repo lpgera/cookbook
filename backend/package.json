@@ -21,7 +21,7 @@
     "kysely-codegen": "^0.20.0"
   },
   "dependencies": {
-    "@apollo/server": "^6.0.0",
+    "@apollo/server": "^6.0.1",
     "@as-integrations/express5": "^2.0.0",
     "@graphql-tools/schema": "^11.0.10",
     "@graphql-tools/utils": "^13.2.3",
